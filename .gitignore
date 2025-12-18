@@ -1,0 +1,86 @@
+# Binaries and executables
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+build/
+dist/
+
+# Go build cache
+*.test
+*.out
+coverage.out
+coverage.html
+
+# Go module cache (usually in GOPATH, but just in case)
+vendor/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Debug files
+*.log
+debug
+__debug_bin*
+
+# Environment and config files (may contain secrets)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Kubeconfig files (contain cluster credentials)
+kubeconfig
+kubeconfig.*
+!kubeconfig.example
+auth/
+workdir/
+
+# Recovery certificates (generated during recovery)
+recovery-tls.crt
+recovery-tls.key
+recovery-ca.crt
+recovery-ca.key
+*.csr
+*.pem
+fullchain.crt
+tls.crt
+tls.key
+ca.crt
+ca.key
+ca.srl
+
+# Backup directories
+cert-backup-*/
+backup/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Test output
+testdata/output/
+*.test.json
+
+# Go workspace files (Go 1.18+)
+go.work
+go.work.sum
+
+# Profiling files
+*.prof
+*.pprof
+cpu.out
+mem.out
+
